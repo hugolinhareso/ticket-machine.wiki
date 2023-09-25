@@ -3,7 +3,7 @@
 ***
 
 👨🏻‍🏫 **Calebe** 👨🏻‍🏫
-* 🏠 [**Home**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki)
+* 🏠 [**Home**](https://github.com/hugolinhareso/ticket-machine/wiki#welcome-to-the-ticket-machine-wiki)
 * 📘 [**Descrição**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Descri%C3%A7%C3%A3o)
 * 💪 [**Team**](https://github.com/MuriloGomesMunhoz/A-SClean/wiki/Team)
 
