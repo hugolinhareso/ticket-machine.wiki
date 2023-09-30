@@ -8,7 +8,7 @@
 | **Complexidade**  | Fácil                                                                     |
 | **Regras de Negócio** | N/D                                                                     |
 | **Pré-condições** | N/D                                                                       |
-| **Pós-condição**  | Um bilhete é impresso e seu valor é debitado do saldo.                    |
+| **Pós-condição**  | Um bilhete é impresso e seu valor é debitado do saldo disponível do cliente                    |
 | **Pontos de Inclusão** | N/D                                                                   |
 | **Pontos de Extensão** | N/D                                                                   |
 
