@@ -21,7 +21,7 @@
 |                                           | 3. O Sistema valida a nota de papel-moeda inserida.                                                  |
 |                                           | 4. O Sistema adiciona o valor ao saldo disponível.                                                   |
 |                                           | 5. O Sistema informa que a nota de papel-moeda foi aceita.                                           |
-|                                           | 6. O sistema informa o saldo atual. Caso de Uso é encerrado.                                         |
+|                                           | 6. O sistema informa o saldo atual da máquina. Caso de Uso é encerrado.                                         |
 
 ### Fluxo de Exceção 1: 3a. O Sistema não valida a nota de papel-moeda.
 
